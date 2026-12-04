@@ -1,6 +1,6 @@
 ## Welcome to Rei's Github!
 
-ITS Engineer in HNTB.
+ITS Engineer at HNTB.
 
 <div align="center">
     <img src="village/village.gif" alt="rei's commit village" />
